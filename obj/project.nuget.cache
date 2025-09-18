@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "co7IstE9NmE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\liribeiro\\Desktop\\I4PRO\\Treinamento\\github-copilot-semana2\\microprojeto-sprint\\microprojeto-sprint.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\liribeiro\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.13\\microsoft.netcore.app.ref.8.0.13.nupkg.sha512",
+    "C:\\Users\\liribeiro\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.13\\microsoft.windowsdesktop.app.ref.8.0.13.nupkg.sha512",
+    "C:\\Users\\liribeiro\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.13\\microsoft.aspnetcore.app.ref.8.0.13.nupkg.sha512",
+    "C:\\Users\\liribeiro\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.13\\microsoft.netcore.app.host.win-x64.8.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

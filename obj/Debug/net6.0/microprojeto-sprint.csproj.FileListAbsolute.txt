@@ -1,0 +1,14 @@
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\bin\Debug\net6.0\microprojeto-sprint.exe
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\bin\Debug\net6.0\microprojeto-sprint.deps.json
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\bin\Debug\net6.0\microprojeto-sprint.runtimeconfig.json
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\bin\Debug\net6.0\microprojeto-sprint.dll
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\bin\Debug\net6.0\microprojeto-sprint.pdb
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.AssemblyInfoInputs.cache
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.AssemblyInfo.cs
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.csproj.CoreCompileInputs.cache
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.dll
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\refint\microprojeto-sprint.dll
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.pdb
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\microprojeto-sprint.genruntimeconfig.cache
+C:\Users\liribeiro\Desktop\I4PRO\Treinamento\github-copilot-semana2\microprojeto-sprint\obj\Debug\net6.0\ref\microprojeto-sprint.dll
